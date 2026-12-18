@@ -1,0 +1,24 @@
+name: Report a problem
+description: Something looks wrong on datamap, pollmap or Siambr
+title: "Problem on "
+labels: ["report"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The page address (filled in when you use the site's link)
+    validations:
+      required: true
+  - type: input
+    id: figure
+    attributes:
+      label: Figure or chart
+      description: Which number, chart or quote, if it's one in particular
+  - type: textarea
+    id: what
+    attributes:
+      label: What looks wrong
+      description: What you saw, and what you expected. A source link helps.
+    validations:
+      required: true
